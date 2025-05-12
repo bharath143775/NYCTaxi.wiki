@@ -30,11 +30,10 @@ This end-to-end data project uses **Microsoft Fabric** services to process, tran
 
 ## 📂 Repository Structure
 
-- `/Pipelines/` – JSON exports or docs of pipelines
+- `/Pipelines/` – zipped JSON exports of pipelines
 - `/PowerBI/` – PBIX files or report snapshots
 - `/SQLScripts/` – All T-SQL used in procedures
-- `/Dataflows/` – JSON exports of Dataflows Gen2
-- `/Assets/` – Diagrams and screenshots
+- `/Assets/Screenshots` – Diagrams and screenshots
 
 ---
 
@@ -47,6 +46,4 @@ This end-to-end data project uses **Microsoft Fabric** services to process, tran
 - Modular structure for reuse and scalability
 
 ---
-
-📝 Explore the next Wiki pages to dive into Data Ingestion, Transformation, and Deployment processes.
-
+➡️ [Next: Data Ingestion](./Data-Ingestion-and-Staging-Process)
