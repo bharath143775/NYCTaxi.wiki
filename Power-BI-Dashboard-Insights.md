@@ -1,6 +1,6 @@
 ## 📈 Power BI Dashboard Insights
 
-This Power BI dashboard visualizes NYC Yellow taxi trip data for 2025, built using Microsoft Fabric and Power BI. It offers a comprehensive view of rider behavior, payment trends, and operational demand patterns.
+This Power BI dashboard visualizes NYC taxi trip data for 2025, built using Microsoft Fabric and Power BI. It offers a comprehensive view of rider behavior, payment trends, and operational demand patterns.
 
 ### Key Insights:
 - **Average Trips per Day**: Over 330,000  
