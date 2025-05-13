@@ -13,5 +13,5 @@ This Power BI dashboard visualizes NYC Yellow taxi trip data for 2025, built usi
 
 ### Dashboard Preview:
 
-![NYC Taxi Dashboard](../Assets/Screenshots/NycTaxi.png)
+![NYC Taxi Dashboard](https://github.com/bharath143775/NYCTaxi/blob/da8b6a053981f1261acf8012f45348e0c414c2f3/Assets/Screenshots/NycTaxi.png)
 
