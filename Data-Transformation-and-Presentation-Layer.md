@@ -44,4 +44,4 @@ This section describes how data is cleaned, joined, and transformed using Datafl
 
 ---
 
-⬅️ [Back to Data Ingestion](./Data-Ingestion-and-Staging-Process) | 📊 [View Power BI Report Setup (coming soon)]()
+⬅️ [Back to Data Ingestion](./Data-Ingestion-and-Staging-Process) | 📊 [View Power BI Report](./Power-BI-Dashboard-Insights)
