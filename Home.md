@@ -24,7 +24,7 @@ This end-to-end data project uses **Microsoft Fabric** services to process, tran
 4. Store output in presentation layer (Warehouse)
 5. Visualize in Power BI with monthly automation
 
-📷 *[Include architecture diagram or screenshots here]*
+📷 ![Architecture diagram](https://github.com/bharath143775/NYCTaxi/blob/211801a793ace54331b0be8aac4b89693f3ca2d8/Assets/Screenshots/Architecture.png)
 
 ---
 
