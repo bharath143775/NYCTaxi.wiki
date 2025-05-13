@@ -31,7 +31,6 @@ This end-to-end data project uses **Microsoft Fabric** services to process, tran
 ## 📂 Repository Structure
 
 - `/Pipelines/` – zipped JSON exports of pipelines
-- `/PowerBI/` – PBIX files or report snapshots
 - `/SQLScripts/` – All T-SQL used in procedures
 - `/Assets/Screenshots` – Diagrams and screenshots
 
